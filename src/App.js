@@ -3,23 +3,14 @@ import './App.css';
 
 function App() {
   return (
-    <div className="App">
-      <header className="App-header">
-        <img src={logo} className="App-logo" alt="logo" />
-        <p>
-          Edit <code>src/App.js</code> and save to reload.
-        </p>
-        <a
-          className="App-link"
-          href="https://reactjs.org"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          Learn React
-        </a>
-      </header>
+    <div style={{ textAlign: 'center', marginTop: '80px', fontFamily: 'Arial' }}>
+      <h1>Lab 12 - AWS Amplify Deployment</h1>
+      <h3>Deployed by: javeria zahid</h3>
+      <p>This React app is hosted on AWS Amplify via GitHub.</p>
+      <p style={{ color: 'green' }}>Deployment Successful!</p>
     </div>
   );
 }
+
 
 export default App;
